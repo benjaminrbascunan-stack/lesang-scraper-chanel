@@ -4,42 +4,46 @@ import time
 import sys
 
 PRECIO_MIN = 2000
-PRECIO_MAX = 13000
+PRECIO_MAX = 57000
 
 EXCLUIR = [
     "oversea",
     "OVERSEA",
+    "コピー",
+    "偽物",
+    "風",
 ]
 
 KEYWORDS = [
-    # — Ropa (FOCO PRINCIPAL: hoodies, zips, chaquetas) —
-    "ヒステリックグラマー パーカー",          # hoodie
-    "ヒステリックグラマー フーディー",        # hoodie (variante)
-    "ヒステリックグラマー ジップパーカー",    # zip hoodie
-    "ヒステリックグラマー ジップ",            # zip
-    "ヒステリックグラマー ジャケット",        # jacket
-    "ヒステリックグラマー ブルゾン",          # blouson/chaqueta
-    "ヒステリックグラマー スウェット",        # sweatshirt
-    "ヒステリックグラマー デニムジャケット",  # denim jacket
-    # — Pantalón (general, una keyword) —
-    "ヒステリックグラマー パンツ",            # pants
-    # — Bolsos (tote, shoulder, backpack) —
-    "ヒステリックグラマー トートバッグ",      # tote
-    "ヒステリックグラマー ショルダーバッグ",  # shoulder
-    "ヒステリックグラマー リュック",          # backpack
-    "ヒステリックグラマー バックパック",      # backpack (variante)
-    # — Accesorios (gorros, jockeys, pulseras, collares) —
-    "ヒステリックグラマー ニット帽",          # gorro de lana
-    "ヒステリックグラマー キャップ",          # jockey/cap
-    "ヒステリックグラマー ブレスレット",      # pulsera
-    "ヒステリックグラマー ネックレス",        # collar
-    "ヒステリックグラマー アクセサリー",      # accesorios general
-    # — Charms —
-    "ヒステリックグラマー チャーム",          # charm
-    "ヒステリックグラマー キーホルダー",      # llavero/charm
-    # — Búsqueda general en inglés —
-    "hysteric glamour hoodie",
-    "hysteric glamour jacket",
+    # — Joyería y accesorios (FOCO: aquí están las oportunidades baratas) —
+    "シャネル ブレスレット",        # pulsera
+    "シャネル リング",              # anillo
+    "シャネル ネックレス",          # collar
+    "シャネル ピアス",              # aros
+    "シャネル イヤリング",          # earrings
+    "シャネル ブローチ",            # broche
+    "シャネル ヘアアクセサリー",    # accesorio de pelo
+    "シャネル スカーフ",            # bufanda
+    # — Monederos y piezas pequeñas —
+    "シャネル コインケース",        # coin case
+    "シャネル 小銭入れ",            # monedero
+    "シャネル カードケース",        # card case
+    
+    # — Carteras/billeteras —
+    "シャネル 財布",                # wallet
+    "シャネル 二つ折り財布",        # billetera corta
+    # — Bolsos (solo ganga excepcional) —
+    "シャネル バッグ",              # bag
+    "シャネル チェーンバッグ",      # chain bag
+    "シャネル マトラッセ",          # matelassé
+    "シャネル クラッチ",            # clutch
+    # — Ropa —
+    "シャネル ジャケット",          # jacket
+    "シャネル ツイード",            # tweed
+    "シャネル ニット",              # knit
+    # — Inglés —
+    "chanel necklace",
+    "chanel bracelet",
 ]
 
 def animacion_carga(pagina, segundos, mensaje="Cargando"):
@@ -128,7 +132,7 @@ def buscar_mercari(keywords):
 
 if __name__ == "__main__":
     print("=" * 50)
-    print("DIGGER LÉ SANG — Scraper Hysteric Glamour")
+    print("DIGGER LÉ SANG — Scraper Chanel")
     print(f"Rango de compra: ¥{PRECIO_MIN} – ¥{PRECIO_MAX}")
     print("=" * 50)
 
